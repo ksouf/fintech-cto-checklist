@@ -1,4 +1,4 @@
-<svg width="1280" height="640" xmlns="http://www.w3.org/2000/svg">
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" style="stop-color:#0f172a"/>
@@ -14,37 +14,39 @@
   <rect width="1280" height="640" fill="url(#bg)"/>
 
   <!-- Decorative elements -->
-  <circle cx="1150" cy="100" r="200" fill="#3b82f6" opacity="0.1"/>
-  <circle cx="100" cy="550" r="150" fill="#06b6d4" opacity="0.1"/>
+  <circle cx="1150" cy="80" r="180" fill="#3b82f6" opacity="0.1"/>
+  <circle cx="80" cy="580" r="120" fill="#06b6d4" opacity="0.1"/>
 
   <!-- Accent line -->
-  <rect x="80" y="180" width="80" height="6" fill="url(#accent)" rx="3"/>
+  <rect x="80" y="120" width="80" height="6" fill="url(#accent)" rx="3"/>
 
   <!-- Title -->
-  <text x="80" y="250" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Fintech CTO Checklist</text>
+  <text x="80" y="190" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Fintech CTO Checklist</text>
 
   <!-- Subtitle -->
-  <text x="80" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="28" fill="#94a3b8">Everything I wish I knew before my first 3am production incident at a bank.</text>
+  <text x="80" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="26" fill="#94a3b8" font-style="italic">Everything I wish I knew before my first 3am production incident at a bank.</text>
 
   <!-- Features -->
-  <text x="80" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#64748b">
-    <tspan x="80" dy="0">Pre-Seed to Series A Readiness</tspan>
-    <tspan x="80" dy="40">Regulatory Compliance (PCI DSS, SOC 2, GDPR)</tspan>
-    <tspan x="80" dy="40">Tech Debt Assessment</tspan>
-    <tspan x="80" dy="40">Architecture Decision Records &amp; Templates</tspan>
-  </text>
+  <text x="50" y="320" font-family="system-ui, sans-serif" font-size="22" fill="#22c55e">&#10003;</text>
+  <text x="80" y="320" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#cbd5e1">Pre-Seed to Series A Readiness</text>
 
-  <!-- Checkmarks -->
+  <text x="50" y="360" font-family="system-ui, sans-serif" font-size="22" fill="#22c55e">&#10003;</text>
+  <text x="80" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#cbd5e1">Regulatory Compliance (PCI DSS, SOC 2, GDPR)</text>
+
   <text x="50" y="400" font-family="system-ui, sans-serif" font-size="22" fill="#22c55e">&#10003;</text>
+  <text x="80" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#cbd5e1">Tech Debt Assessment</text>
+
   <text x="50" y="440" font-family="system-ui, sans-serif" font-size="22" fill="#22c55e">&#10003;</text>
-  <text x="50" y="480" font-family="system-ui, sans-serif" font-size="22" fill="#22c55e">&#10003;</text>
-  <text x="50" y="520" font-family="system-ui, sans-serif" font-size="22" fill="#22c55e">&#10003;</text>
+  <text x="80" y="440" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#cbd5e1">Architecture Decision Records &amp; Templates</text>
+
+  <!-- Divider -->
+  <rect x="80" y="480" width="400" height="1" fill="#334155"/>
 
   <!-- Author -->
-  <text x="80" y="600" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#94a3b8">By Khaled Souf</text>
-  <text x="240" y="600" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#64748b">Fractional CTO for Fintech  |  17 years  |  ksouf.com</text>
+  <text x="80" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#f1f5f9">Khaled Souf</text>
+  <text x="80" y="550" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#64748b">Fractional CTO for Fintech  ·  17 years  ·  ksouf.com</text>
 
-  <!-- GitHub icon suggestion -->
-  <rect x="1080" y="560" width="120" height="40" rx="8" fill="#3b82f6" opacity="0.2"/>
-  <text x="1100" y="587" font-family="system-ui, sans-serif" font-size="18" fill="#3b82f6">Open Source</text>
+  <!-- Open Source badge -->
+  <rect x="1050" y="510" width="150" height="44" rx="8" fill="#3b82f6" opacity="0.15"/>
+  <text x="1125" y="538" font-family="system-ui, sans-serif" font-size="18" fill="#3b82f6" text-anchor="middle">Open Source</text>
 </svg>
