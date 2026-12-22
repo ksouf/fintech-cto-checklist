@@ -44,7 +44,7 @@
 
   <!-- Author -->
   <text x="80" y="520" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#f1f5f9">Khaled Souf</text>
-  <text x="80" y="550" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#64748b">Fractional CTO for Fintech  ·  17 years  ·  ksouf.com</text>
+  <text x="80" y="550" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#64748b">Co-founder &amp; CTO, Togethrust  ·  19+ years  ·  ksouf.com</text>
 
   <!-- Open Source badge -->
   <rect x="1050" y="510" width="150" height="44" rx="8" fill="#3b82f6" opacity="0.15"/>
