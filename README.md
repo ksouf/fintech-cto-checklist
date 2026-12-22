@@ -2,7 +2,7 @@
 
 Everything I wish I knew before my first 3am production incident at a bank.
 
-Free checklists and templates for founders and engineering leaders, distilled from 19+ years building regulated financial systems at BNP Paribas, Société Générale, Crédit Agricole and Desjardins, across 5 countries, and from running engineering at a supervised fintech today.
+Free checklists and templates for founders and engineering leaders, distilled from nearly 20 years building regulated financial systems at BNP Paribas, Société Générale, Crédit Agricole and Desjardins, across 5 countries, and from running engineering at a supervised fintech today.
 
 ---
 
@@ -32,7 +32,7 @@ Free checklists and templates for founders and engineering leaders, distilled fr
 
 ## About the Author
 
-I'm **Khaled Souf**, co-founder and CTO of [Togethrust](https://togethrust.com), an ACPR-supervised French fintech digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Based in Paris.
+I'm **Khaled Souf**, co-founder and CPTO of [Togethrust](https://togethrust.com), an ACPR-supervised French fintech digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Based in Paris.
 
 Alongside it, I work selectively as a fractional CTO and technical advisor for Seed to Series B founders, run tech audits, and do technical due diligence for investors. At most two client engagements at a time.
 
