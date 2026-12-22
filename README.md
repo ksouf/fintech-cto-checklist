@@ -34,7 +34,7 @@ Free checklists and templates for founders and engineering leaders, distilled fr
 
 I'm **Khaled Souf**, co-founder and CPTO of [Togethrust](https://togethrust.com), an ACPR-supervised French fintech digitizing diaspora savings, incubated at the HEC Paris Incubator and Station F. Based in Paris.
 
-Alongside it, I work selectively as a fractional CTO and technical advisor for Seed to Series B founders, run tech audits, and do technical due diligence for investors. At most two client engagements at a time.
+Alongside it, I work selectively as a fractional CTO for Seed to Series B founders, getting AI from pilot to production, and run tech audits and technical due diligence for investors. At most two client engagements at a time.
 
 **Want a second read on your own stack?**
 
